@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>GorrasCris - Gorras Normales</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      margin: 0;
+    }
+    .catalogo {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .gorra {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 230px;
+      margin: 15px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .gorra img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+    .precio {
+      font-weight: bold;
+      color: #e91e63;
+      margin-top: 10px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    a {
+      color: #ffd700;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🧢 GorrasCris</h1>
+    <p>Tienda de Gorras originales y Articulos de Beisbol al mejor precio</p>
+  </header>
+
+  <div class="catalogo" id="catalogoGorras">
+    <!-- Las gorras normales se agregan con JavaScript -->
+  </div>
+
+  <footer>
+    <p>📞 WhatsApp: <a href="https://wa.me/50575020727" target="_blank">+505 7502-0727</a></p>
+    <p>📧 Email: <a href="mailto:gorrascris@gmail.com">gorrascris@gmail.com</a></p>
+    <p>📸 Instagram: <a href="https://instagram.com/gorrascris" target="_blank">@GorrasCris</a></p>
+    <p>&copy; 2025 GorrasCris</p>
+  </footer>
+
+  <script>
+    const gorrasNormales = [
+      {
+        nombre: "Gorras New Era",
+        precio: "C$ 1000",
+        imagen: "https://www.famcapstore.com/cdn/shop/collections/P3030722_45b8e201-6323-477d-90bf-1a9d5ab101a6.jpg?v=1730137730 "
+      },
+      {
+        nombre: "Gorras Ariat",
+        precio: "C$ 1500",
+        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuRqpQF8tzMMh-eJ4w1Zyp6O_OU_uPwvexBw&s "
+      },
+      {
+        nombre: "Camisas de la Mlb",
+        precio: "C$ 800",
+        imagen: "https://cdn.septimaentrada.com/uploads/media/2019/09/27/los-jerseys-mas-vendidos-en-10.jpg  "
+      },
+      {
+        nombre: "Equipo de cachar",
+        precio: "C$ 10,920",
+        imagen: "https://i.ebayimg.com/thumbs/images/g/-YMAAeSwXOZoZFlY/s-l1200.jpg "
+      },
+      {
+        nombre: "Guantes raulin",
+        precio: "C$ 2000",
+        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJuZlnRwCwZ2VNyu3x0x3IQ6lGHJv8Ra6AGA&s " 
+      },
+      {
+        nombre: "Bates de Beisbol",
+        precio: "C$9,828 ",
+        imagen: "https://www.kr3bats.com/cdn/shop/t/18/assets/home_banner3.jpg?v=4922562120406353791696948819 " 
+      }   
+    ];
+
+    const contenedor = document.getElementById("catalogoGorras");
+
+    gorrasNormales.forEach(gorra => {
+      const div = document.createElement("div");
+      div.className = "gorra";
+      div.innerHTML = `
+        <img src="${gorra.imagen}" alt="${gorra.nombre}">
+        <h2>${gorra.nombre}</h2>
+        <p class="precio">${gorra.precio}</p>
+      `;
+      contenedor.appendChild(div);
+    });
+  </script>
+
+</body>
+</html>
